@@ -21,8 +21,7 @@ My research focuses on robotics and autonomous systems, integrating perception, 
   [IEEE Xplore](https://doi.org/10.1109/ARIS70457.2026.11734422)
 - Morteza Aliyari, Cheng-Huan Tsai, Tsung-Kai Lin, **En-Rong Wang**, Ming-Li Chiang, and Li-Chen Fu, "**Safe TSY Null-Space Deep Reinforcement Learning for Bearing-Rigid Quadrotor Formations**," *23rd IFAC World Congress*, Busan, Republic of Korea, 2026.
   *Accepted and presented; online publication pending.*
-- **"Dwell-Validated Arrival and Null-Space Collision Avoidance in Dense Environments via Reinforcement Learning for Bearing-Rigid UAV Formations,"** *IEEE Robotics and Automation Letters (RA-L).*  
-  *Manuscript in preparation for submission.*
+- Morteza Aliyari, Cheng-Huan Tsai, Tsung-Kai Lin, **En-Rong Wang**, Ming-Li Chiang, and Li-Chen Fu, "**DANCER: Learning Dense-Clutter Navigation and Settled Arrival for Bearing-Rigid UAV Formations via Safe Reinforcement Learning,**" *IEEE Robotics and Automation Letters (RA-L).* *Under review.*
   
 ## Selected Robotics Projects
 
